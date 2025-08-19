@@ -1,0 +1,81 @@
+
+<!-- Interpolation examples -->
+ <div>
+ <div class="example-section">
+    <h2>Interpolation</h2>
+    <p><strong>Full Name: </strong>{{firstName}} {{lastName}}</p>
+    <p><strong>Total Items: </strong>{{itemCount}}</p>
+    <p><strong>Total Price: </strong>{{price * quantity | currency}}</p>
+ </div>
+
+ <br>
+ <br>
+
+ <!-- Property Bindings -->
+  <div class="example-section">
+        <h2>Property Bindings</h2>
+        <button [disabled]="isDisabled" class="btn btn-primary" (click)="onButtonClick()">{{this.buttonTitle}}</button>
+        {{clickMessage}}
+        <br>
+        <br>
+        <img [src]="imageUrl" alt="Sample Image" class="img">
+        <br>
+        <br>
+        <div [class.active]="isActive" class="status-box">
+            Status: Active
+        </div>
+    </div>   
+
+        <br>
+        <br>
+
+    <!-- Event Bindings Examples -->
+    <div class="example-section">
+        <h2>Event Bindings</h2>
+        <button class="class btn btn-primary" (click)="onEventButtonClick()">Click Me!</button>
+        <br>
+        <p>{{eventClickMessage}}</p>
+        <br>
+        <input type="text" class="input" (input)="onInput($event)" placeholder="Type Something Here....">
+        <br>
+        <p for="">Your Typed: {{inputMessage}}</p>
+        <br>
+        <br>
+        <div class="hover-box" (mouseover)="onMouseOver()" (mouseleave)="onMouseLeave()">Hover over me! </div>
+        <br>
+        <p>{{message}}</p>
+    </div>
+
+        
+    <br>
+    <br>
+
+    <div class="example-section">
+        <h2>Two ways data bindings</h2>
+        <input type="text" class="input" placeholder="Enter your name" [(ngModel)]="username">
+        <p>Hello, {{username}}</p>
+    </div>
+
+    <br>
+    <br>
+    <!-- Two ways data bindings -->
+    <div class="example-section">
+        <label>
+            <input [(ngModel)]="isChecked" type="checkbox">Check me
+        </label>
+        <p>Checkbox is: {{isChecked ? 'checked' : 'not checked'}}</p>
+    </div>
+    <br>
+    <br>
+
+    <div class="example-section">
+        <select title="option" name="dropdown" id="" [(ngModel)]="isSelectedOption">
+            <option value="option1">Option 1</option>
+            <option value="option2">Option 2</option>
+        </select>
+        <p>Selected Options: {{isSelectedOption}}</p>
+    </div>
+
+        <br>
+    <br>
+  </div>
