@@ -13,9 +13,9 @@ export class CoursesComponent implements OnInit {
 
   courses: Course[] = [];
 
-  constructor(private courseService: CoursesService) {
-   
+  constructor(private courseService: CoursesService) {   
   }
+  
   ngOnInit(): void {
     this.loadCourses();
   }
